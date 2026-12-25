@@ -1,0 +1,45 @@
+.VPDoc .aside {
+  display: none !important;
+}
+
+.VPSidebarItem.book-subtoc-host > .item {
+  display: none;
+}
+
+.book-subtoc {
+  margin: 0;
+  padding: 2px 0 6px 14px;
+  border-left: 1px solid var(--vp-c-divider);
+}
+
+.book-subtoc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.book-subtoc-list li {
+  margin: 0;
+}
+
+.book-subtoc-list a {
+  display: block;
+  padding: 3px 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.15s ease;
+}
+
+.book-subtoc-list a:hover,
+.book-subtoc-list a.active {
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+}
+
+html[data-bilingual-mode='both'] .book-subtoc-list a .nav-en {
+  font-size: 0.84em;
+  opacity: 0.78;
+}
