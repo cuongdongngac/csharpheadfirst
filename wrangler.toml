@@ -1,7 +1,7 @@
 # Cloudflare Pages (git integration)
-# Root directory: /
+# Root directory: site (or / with output site/.vitepress/dist)
 # Build command: npm run build
-# Build output directory: site/.vitepress/dist
+# Build output directory: .vitepress/dist (or site/.vitepress/dist)
 # Node.js version: 20
 name = "csharpheadfirst"
 compatibility_date = "2024-09-23"

@@ -14,7 +14,6 @@ _work-dump-*.json
 __pycache__/
 *.pyc
 FIG_CATALOG.csv
-site/vercel.json
 site/.vitepress/data/fig-catalog.json
 AGENTS.md
 BILINGUAL_BOOK_RULE.md
