@@ -13,6 +13,7 @@
   },
   "devDependencies": {
     "markdown-it-mathjax3": "^4.3.2",
+    "search-insights": "2.17.3",
     "vitepress": "^1.6.3"
   }
 }
