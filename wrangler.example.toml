@@ -1,0 +1,13 @@
+# Cloudflare Pages (manual CLI deploy only: rename to wrangler.toml)
+# Git integration settings in Cloudflare dashboard:
+#   Root directory: site
+#   Build command: npm run build
+#   Build output directory: .vitepress/dist
+#   Deploy command: (leave empty - Cloudflare deploys Pages natively)
+# Node.js version: 20
+name = "csharpheadfirst"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "site/.vitepress/dist"
+
+[build]
+command = "npm run build"
